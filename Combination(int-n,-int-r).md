@@ -10,4 +10,4 @@
 	          }
             }
             //Console Output:
-            10
+            10.0
