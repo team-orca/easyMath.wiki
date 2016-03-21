@@ -1,6 +1,5 @@
 # print()
 ##### Returns the absolute value of n
-##### Input types: int, long, double, float. Return type: double.
 ## Usage:
 ##### Java Code:
 
