@@ -18,7 +18,7 @@ Java version of EasyMath works via using **static access**
          1.0
 Or you can use it like:
 
-        public class Test **extends** EasyMath{
+        public class Test extends EasyMath{
         public static void main(String...args){
         print(absoluteValue(-1));
           }
