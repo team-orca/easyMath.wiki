@@ -1,5 +1,5 @@
 # print()
-##### Returns the absolute value of n
+##### Prints the return of a method
 ## Usage:
 ##### Java Code:
 
