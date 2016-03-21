@@ -4,13 +4,19 @@
 ## Usage:
 ##### Java Code:
 
-     import math.EasyMath;
-     class Test{
-     public static void main(String...args){
-     boolean isPr=true;
-     isPr = EasyMath.isPrime(7);
-     System.out.println(isPr);
-     }
-     }
-     //Console Output
-     True
+    public class Test {
+	        public static void main(String...args){
+	        double[][] x = {{1,2,3},{3,2,1},{2,1,3}};
+	        double N = 0;
+	        try {
+		N = EasyMath.determinant2DMatrix(x);
+	        } catch (Exception e) {
+	
+		e.printStackTrace();
+	        }
+	        System.out.println(N);
+	       }
+            //Console Output:
+            -12
+
+  
