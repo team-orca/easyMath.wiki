@@ -1,5 +1,5 @@
 # absoluteValue(n)
-##### Prints the absolute value of n
+##### Returns the absolute value of n
 ##### Input types: int, long, double, float. Return type: double.
 ## Usage:
 ##### Java Code:
