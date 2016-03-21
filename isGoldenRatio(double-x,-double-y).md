@@ -1,6 +1,5 @@
 # isGoldenRatio(double x, double y)
 ##### Returns 'true' if x/y=[GoldenRatio](https://en.wikipedia.org/wiki/Golden_ratio)
-#### Input types: int[][] , boolean[][], String[][], float[][], double[][], char[][]  
 ## Usage:
 ##### Java Code:
 
