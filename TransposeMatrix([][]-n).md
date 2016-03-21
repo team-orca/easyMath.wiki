@@ -1,6 +1,6 @@
 # TransposeMatrix([][] n)
 ##### Returns the transpose of matrix 'n'
-#### Return types: int[][] , long[][], char[][], String[][], float[][] 
+#### Return types: int[][] , char[][], String[][], float[][] 
 ## Usage:
 ##### Java Code:
 
